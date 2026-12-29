@@ -183,6 +183,12 @@ flowchart TD
 
 ---
 
+## 📌 Disclaimer
+
+> **Independent Personal Projects:** All repositories under `@bonjoski` are independent, non-commercial personal hobby and research projects developed solely on my own time and personal hardware for single-developer workstation ergonomics. The views, designs, and code here are strictly my own and have no affiliation with, endorsement from, or relation to any current or past employer.
+
+---
+
 ## 📄 License
 
 Licensed under the [Apache License 2.0](LICENSE) — Copyright 2026 Ben Skolmoski.
