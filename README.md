@@ -11,6 +11,8 @@
 > [!NOTE]
 > **Developer Tooling & Safe Harbor Scope:** Every repository listed here is an open-source, single-developer workstation utility built on standard OS primitives (Apple Seatbelt, Linux Landlock/seccomp, macOS Hypervisor/`libkrun`, Touch ID/TPM2, APFS/Linux CoW) with zero cloud telemetry and zero mandatory SaaS control planes.
 
+> **Independent Personal Projects:** All repositories under `@bonjoski` are independent, non-commercial personal hobby and research projects developed solely on my own time and personal hardware for single-developer workstation ergonomics. The views, designs, and code here are strictly my own and have no affiliation with, endorsement from, or relation to any current or past employer.
+
 ---
 
 ## ⚡ 60-Second Quickstart
@@ -180,12 +182,6 @@ flowchart TD
 | **Governance** | [`.github`](https://github.com/bonjoski/.github) | All 17 public repositories | GitHub Actions CI & OSS community health | SHA-pinned reusable workflows, `SECURITY.md`, DSSE receipt checks |
 | **Distribution** | [`homebrew-tap`](https://github.com/bonjoski/homebrew-tap) | Signed GitHub Releases (GoReleaser) | Developer macOS/Linux workstations | `brew install bonjoski/tap/<tool>` (bottles + `--HEAD` formulas) |
 | **Distribution** | [`homebrew-locksmith`](https://github.com/bonjoski/homebrew-locksmith) | Signed `locksmith` releases | Developer macOS workstations | Codesigned Touch ID / Keychain entitlements formula |
-
----
-
-## 📌 Disclaimer
-
-> **Independent Personal Projects:** All repositories under `@bonjoski` are independent, non-commercial personal hobby and research projects developed solely on my own time and personal hardware for single-developer workstation ergonomics. The views, designs, and code here are strictly my own and have no affiliation with, endorsement from, or relation to any current or past employer.
 
 ---
 
