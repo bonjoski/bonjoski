@@ -1,4 +1,4 @@
-# Ben Skolmoski (`@bonjoski`)
+# Bonjo (`@bonjoski`)
 
 [![Go Version](https://img.shields.io/badge/Go-1.27%2B-00ADD8.svg?logo=go)](https://go.dev)
 [![Zero-SaaS](https://img.shields.io/badge/SaaS-Zero_(100%25_Local)-blueviolet.svg)](#architecture)
